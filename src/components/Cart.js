@@ -33,7 +33,7 @@ export default function Cart({ cityName, items, totals, onRemove, onClear }) {
 
           <div className="cartActions">
             <button className="btn" onClick={onClear}>Clear</button>
-            <button className="btn btnPrimary" onClick={() => alert("Reserva simulada ✅")}>Reserve</button>
+            <button className="btn btnPrimary" onClick={() => alert("Reserva simulada")}>Reserve</button>
           </div>
         </>
       )}
